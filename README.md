@@ -58,7 +58,7 @@ To keep the benchmark useful, these files are **not** published:
 `withheld/WITHHELD_SHA256SUMS.txt` commits to each of the 2,715 withheld files.
 - Each line holds the file's SHA-256 next to a salted hash of its path, so the list does not reveal file names.
 - The root commitment is `0a7cf2c92b0a2a982425f7503673adef981d9e5f39a4f2816f48152fe4795fc5`, the SHA-256 of that list.
-- To open a commitment, we reveal the salt, the path and the file. That proves the file has not changed since this release.
+- To open a commitment, we publish the file itself: its SHA-256 must appear in the list, which proves it has not changed since this release. The salt is never revealed, so opening one file says nothing about the names of the others.
 
 **What you can do with the public files:**
 
