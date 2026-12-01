@@ -1,0 +1,11 @@
+{
+  "contract": "CX",
+  "bars_1h_file": "data/bars_1h.csv",
+  "bars_1m_file": "data/bars_1m.csv.gz",
+  "lookback_hours": 24,
+  "take_profit": 0.006,
+  "stop_loss": 0.004,
+  "max_hold": 24,
+  "fee_bps": 5.0,
+  "account_deposit": 0.0010
+}

@@ -1,0 +1,12 @@
+{
+  "instrument": "PERP-X",
+  "bars_file": "data/bars_1d.csv",
+  "funding_file": "data/funding.csv",
+  "zscore_window": 20,
+  "zscore_scale": 2.0,
+  "vol_target": 0.40,
+  "vol_lookback": 60,
+  "max_leverage": 2.0,
+  "fee_bps": 5.0,
+  "slippage_bps": 2.0
+}

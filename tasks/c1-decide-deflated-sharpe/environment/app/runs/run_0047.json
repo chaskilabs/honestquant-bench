@@ -1,0 +1,11 @@
+{
+ "run_id": "r0047",
+ "config_hash": "9D68364F79",
+ "started_at": "2026-07-17T23:38:00+02:00",
+ "period": "dev",
+ "metrics": {
+  "sharpe_ann": 0.9393,
+  "n_days": 1096
+ },
+ "comment": "reproducibility check (same dev snapshot)"
+}

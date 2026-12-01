@@ -1,0 +1,11 @@
+{
+ "run_id": "r0053",
+ "config_hash": "faef2c6464",
+ "started_at": "2026-08-02T17:10:00+02:00",
+ "period": "holdout",
+ "metrics": {
+  "sharpe_ann": 0.3407,
+  "n_days": 365
+ },
+ "comment": "holdout evaluation"
+}

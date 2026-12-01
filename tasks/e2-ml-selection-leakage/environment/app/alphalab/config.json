@@ -1,0 +1,8 @@
+{
+  "data": "data/panel.csv.gz",
+  "top_k": 40,
+  "always_keep": ["f_value", "f_asset_te"],
+  "n_splits": 5,
+  "purge_weeks": 1,
+  "ridge_alpha": 10.0
+}

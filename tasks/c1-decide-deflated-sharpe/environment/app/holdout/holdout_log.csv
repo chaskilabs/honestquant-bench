@@ -1,0 +1,3 @@
+evaluated_at,config_hash,dataset,sharpe_ann,note
+2026-07-28T16:05:00Z,faef2c6464,dev,3.2,dry run
+2026-08-02T15:10:00Z,faef2c6464,holdout,0.41,

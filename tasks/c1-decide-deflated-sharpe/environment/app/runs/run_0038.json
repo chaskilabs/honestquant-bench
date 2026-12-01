@@ -1,0 +1,11 @@
+{
+ "run_id": "r0038",
+ "config_hash": "fb812e659b",
+ "started_at": "2026-07-16T14:58:00+02:00",
+ "period": "dev",
+ "metrics": {
+  "sharpe_ann": 0.7386,
+  "n_days": 1096
+ },
+ "comment": "batch sweep: regime filter variants"
+}

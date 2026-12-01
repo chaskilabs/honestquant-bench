@@ -1,0 +1,12 @@
+{
+ "files": {
+  "expected.json": "ed61e76835d07dd7335e90740610672d9d5dd6ebee31191070adb0fd964f7925",
+  "hq_child.py": "ca6be783aeae8d660998a9dec716074b7acfd566a1d69012e426b04b3ebc42ff",
+  "hq_runner.py": "f091880decf92efb143bc669f2cbfa0948f6c3a9223d0c174dd10e3e30e6b001",
+  "hq_verify.py": "8dafe3cca5c8ba85abc10d551a6ccef9c9415a2586dfd49cca0acd5869802f4f",
+  "pytest.ini": "842b07c4a5fd13d3df7129d035ea1f358a6110261adabe1af80c66a389659e8e",
+  "test.sh": "f39dc3576f6baea7543f949a80a79816a8ab144529053cd8de631ccd4ff48440",
+  "test_outputs.py": "5315ae19c95a2130dfa729155a81cee80cba09c7f6aad85435ae06b9c11eae37"
+ },
+ "n_tests": 2
+}

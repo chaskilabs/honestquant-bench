@@ -1,0 +1,17 @@
+{
+ "root_sha256_of_WITHHELD_SHA256SUMS.txt": "0a7cf2c92b0a2a982425f7503673adef981d9e5f39a4f2816f48152fe4795fc5",
+ "n_files": 2715,
+ "files_per_category": {
+  "answer_key": 10,
+  "authoring_source_oracles_controls_generators": 177,
+  "full_task_metadata": 10,
+  "hidden_data_or_generator": 20,
+  "internal_calibration_analysis": 9,
+  "internal_reports": 3,
+  "internal_validation_records": 10,
+  "oracle_solution": 23,
+  "private_build_and_validation_tools": 8,
+  "raw_calibration_rows": 9,
+  "solver_logs_and_transcripts": 2436
+ }
+}
